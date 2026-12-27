@@ -36,7 +36,7 @@ From the USGS 3D Elevation Program (3DEP): bare-earth lidar at 1 meter, or 2 met
 
 ### Does it work outside the United States?
 
-The app does; the data does not. You can live anywhere, but the land has to be in the United States, because the elevation comes from the U.S. Geological Survey. If you are abroad, the map opens on US land and you move it to yours. Drawing, importing or exploring land anywhere else shows "This area is not available yet. Land Terrain works for land in the United States." Nothing is saved or downloaded and your free parcel is not used.
+The app does; the data does not. You can live anywhere, but the land has to be in the United States, because the elevation comes from the U.S. Geological Survey. If you are abroad, the map opens on US land; search for yours or move the map to it. Drawing, importing or exploring land anywhere else shows "This area is not available yet. Land Terrain works for land in the United States." Nothing is saved or downloaded and your free parcel is not used.
 
 ### What about Alaska, Hawaii and the territories?
 
@@ -54,6 +54,10 @@ Every watershed carries a grade from the terrain itself. On hilly and rolling la
 
 Yes, once the parcel's elevation is downloaded. Download it at home on Wi-Fi, then take the app out on the land. The satellite imagery under the map comes from Apple Maps and needs a connection; the analysis does not.
 
+### How do I find my land on the map?
+
+Tap the search field at the top of the map when you draw, explore or make a circle. It takes a place name, an address, a county or a lake, or coordinates (latitude first, such as `36.5035, -92.5065`, or as Apple Maps and Google Maps copy them). The map moves there; nothing is created until you draw or save. The search is Apple Maps and needs a connection; coordinates work without one.
+
 ### The download stopped. Do I start again?
 
 No. Tiles that already arrived are kept. Open the parcel again with a connection and the download continues where it stopped. If the USGS server is busy, the app says so; try again a little later.
@@ -64,7 +68,7 @@ A single analysis has a size limit so that it fits in the phone's memory. Draw a
 
 ### How do I bring in my boundary?
 
-Draw it on the map, use a circle around where you stand, or import a KML, KMZ, GPX or GeoJSON file (from the Files app, Mail or AirDrop, or with **Open in Land Terrain**). Parcels you plot in **Deed to Map** appear under **Add your land › From Deed to Map**.
+Draw it on the map, use a circle around where you stand or around a place you search for, or import a KML, KMZ, GPX or GeoJSON file (from the Files app, Mail or AirDrop, or with **Open in Land Terrain**). Parcels you plot in **Deed to Map** appear under **Add your land › From Deed to Map**.
 
 ### How much space does it use, and how do I free it?
 
@@ -76,7 +80,7 @@ Each parcel keeps its elevation on the device, usually a few to a few dozen mega
 
 ### What is free, and what does Pro add?
 
-Free: one parcel with the Terrain, Water and Slope layers, Explore (look at any spot without saving it) and the map image. **Land Terrain Pro** is a one-time purchase that adds unlimited parcels, the pond planner, driveway profiles, creek crossings, Place a culvert, the PDF report and exports (KMZ, KML, GeoJSON, GPX, CSV) and 2 ft contours. The price is shown in the app and on the App Store. There is no subscription.
+Free: one saved parcel with the Terrain, Water and Slope layers, including the watershed above any point you tap, and the map image; plus Explore, to look at any spot without saving it: flow paths, wet spots, slope and terrain. **Land Terrain Pro** is a one-time purchase that adds unlimited parcels, the watershed above any point in Explore, the pond planner, driveway profiles, creek crossings, Place a culvert, the PDF report and exports (KMZ, KML, GeoJSON, GPX, CSV) and 2 ft contours. The price is shown in the app and on the App Store. There is no subscription.
 
 ### I bought Pro, but the app shows it locked.
 
@@ -90,7 +94,7 @@ Purchases are handled by Apple. Request a refund at [reportaproblem.apple.com](h
 
 ## Privacy
 
-No account, no analytics, no advertising, and nothing is collected. Read the [Privacy Policy]({{ site.baseurl }}/privacy).
+No account and no advertising. The app sends usage statistics (which tools are used) through Google Analytics, not linked to you and never with the location of your land. Read the [Privacy Policy]({{ site.baseurl }}/privacy).
 
 ---
 

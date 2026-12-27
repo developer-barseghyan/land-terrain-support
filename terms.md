@@ -8,8 +8,8 @@ permalink: /terms
 
 **Land Terrain: Topo & Drainage**
 
-Effective date: 24 November 2026
-Developer: Tigran Barseghyan
+Effective date: 24 November 2026<br>
+Developer: Tigran Barseghyan<br>
 Contact: **developer.barseghyan@gmail.com**
 
 By downloading or using the app you agree to these terms. Your use is also subject to Apple's Licensed Application End User License Agreement, which governs apps from the App Store.
@@ -40,7 +40,7 @@ You are responsible for having the right to use any boundary file you import.
 
 ## 4. Purchases
 
-The app is free to download. The free version includes one parcel with the Terrain, Water and Slope layers, Explore and the map image.
+The app is free to download. The free version includes one saved parcel with the Terrain, Water and Slope layers and the map image, and Explore with flow paths, wet spots, slope and terrain. Measuring the watershed above a point in Explore is part of Land Terrain Pro.
 
 **Land Terrain Pro is a one-time purchase, not a subscription.** There is nothing to renew and nothing to cancel. It is available to your Family Sharing group. The price is shown in the app and on the App Store before you buy. Pro works for land in the United States, like the rest of the app.
 

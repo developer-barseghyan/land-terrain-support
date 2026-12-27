@@ -19,7 +19,7 @@ The Universal Links files are **not** here: they belong to the root site and are
 
 ## Before publishing
 
-- The effective date is 23 November 2026 on `privacy.md` and 24 November 2026 on `terms.md`. Change it to the release date if you prefer.
+- The effective date is 24 November 2026 on `privacy.md` and `terms.md`. Change it to the release date if you prefer.
 - The contact address is developer.barseghyan@gmail.com on every page.
 - Section 9 of the terms assumes you publish from Armenia, as in Deed to Map's terms.
 
@@ -29,7 +29,7 @@ Run from the root of the Land Terrain repository. The site gets its own checkout
 `../developer-barseghyan.github.io`), so the support repository is never nested inside this one.
 
 ```bash
-rsync -a --delete --exclude README.md --exclude .git site/ ../land-terrain-support/
+rsync -a --delete --exclude README.md --exclude .git --exclude .DS_Store site/ ../land-terrain-support/
 ```
 
 ```bash
@@ -62,7 +62,7 @@ If `/privacy` or `/terms` gives 404 while `/` works, wait another minute (Pages 
 Edit the files here in `site/`, commit them in the Land Terrain repository, then copy and push:
 
 ```bash
-rsync -a --delete --exclude README.md --exclude .git site/ ../land-terrain-support/
+rsync -a --delete --exclude README.md --exclude .git --exclude .DS_Store site/ ../land-terrain-support/
 ```
 
 ```bash
