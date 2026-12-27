@@ -24,7 +24,7 @@ Your parcels and everything you save with them stay on your device.
 
 ## What stays on your device
 
-- the parcels you draw, import or make around where you stand, and their names
+- the parcels you draw, import or make with a circle, and their names
 - the elevation, stream lines and rainfall figures downloaded for each parcel
 - the ponds, profiles, crossings, culverts and watersheds you save
 - your settings, such as units, the default grade limit and whether usage statistics are shared
@@ -33,7 +33,7 @@ None of it is sent to the developer or to anyone else. If you use iCloud Backup,
 
 ## Location
 
-Location is used only when you ask for it: to center the map where you are (**Explore here**, drawing your land) and to make a parcel around where you stand. It is processed on the device. The app does not store your location by itself and never sends it to the developer.
+Location is used only when you ask for it: to center the map where you are (**Explore here**, drawing your land) and to make a parcel around where you stand. Once you have allowed it, **Add your land** also looks at it to offer a circle around you or, outside the United States, around a place. It is processed on the device. The app does not store your location by itself and never sends it to the developer.
 
 If you explore around where you stand, or make a parcel there, that area is downloaded like any other parcel (see the next section), so the request to USGS names an area near you. You can refuse location access and still draw, import and analyse any parcel.
 
