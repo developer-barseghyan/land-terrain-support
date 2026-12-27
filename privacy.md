@@ -8,7 +8,7 @@ permalink: /privacy
 
 **Land Terrain: Topo & Drainage**
 
-Effective date: 19 December 2026<br>
+Effective date: 27 December 2026<br>
 Developer: Tigran Barseghyan<br>
 Contact: **developer.barseghyan@gmail.com**
 
@@ -27,7 +27,7 @@ Your parcels and everything you save with them stay on your device.
 - the parcels you draw, import or make around where you stand, and their names
 - the elevation, stream lines and rainfall figures downloaded for each parcel
 - the ponds, profiles, crossings, culverts and watersheds you save
-- your settings, such as units and the default grade limit
+- your settings, such as units, the default grade limit and whether usage statistics are shared
 
 None of it is sent to the developer or to anyone else. If you use iCloud Backup, your device backup is covered by Apple's terms, not by this policy. Deleting a parcel deletes its data; deleting the app deletes everything it stored.
 
@@ -66,11 +66,13 @@ The app sends usage statistics to Google Analytics for Firebase, a service of Go
 
 What is never sent: coordinates, boundaries, addresses, place names or anything typed into search, parcel names, file names, areas or other measurements, and anything that places your land more precisely than "in the United States". The app does not read the advertising identifier (IDFA), does not ask to track you, turns off ad personalization signals and ad network registration, and never sets a user ID. The statistics are not linked to your identity and are not used for tracking or advertising.
 
-Google processes these statistics under [Google's privacy policy](https://policies.google.com/privacy) and keeps the event records for 14 months, the retention period set in Google Analytics, after which they are deleted; reports keep only totals. There is no switch in the app; if you do not want them sent, you can turn off the app's network access in iOS Settings, which also stops elevation downloads.
+Google processes these statistics under [Google's privacy policy](https://policies.google.com/privacy) and keeps the event records for 14 months, the retention period set in Google Analytics, after which they are deleted; reports keep only totals.
+
+You can turn the statistics off in the app: **Settings > Privacy > Share usage statistics**. The switch is on by default, and your choice is stored on your device. When it is off, the app sends no statistics from that moment, including what Google Analytics would add by itself, and everything else in the app keeps working. Turning it off does not remove records already sent; those are deleted after the 14 months above.
 
 ## Sharing with the developer's other apps
 
-Land Terrain shares saved parcel boundaries with the developer's other landowner apps (such as Deed to Map) through a file in an App Group container on your device, so a parcel you made in one app can be opened in another. The file never leaves the device.
+Land Terrain writes the boundaries of your saved parcels, with their names, to a file in an App Group container on your device, so that the developer's other landowner apps can offer them when they support it. The file never leaves the device.
 
 ## Exports and sharing
 
@@ -84,11 +86,13 @@ The app's App Store privacy label is **Data Not Linked to You**: usage data (pro
 
 ## Children
 
-The app is not directed at children and does not knowingly collect personal information from anyone, including children. The usage statistics above are the same for every user.
+The app is not directed at children and does not knowingly collect personal information from anyone, including children. The usage statistics above, and the switch that turns them off, are the same for every user.
 
 ## Your rights
 
-Because no personal data is collected, the developer holds nothing about you to access, correct or delete. You control what is on your device: turn location access off at any time in iOS Settings, delete parcels in the app, or delete the app to remove everything it stored.
+The usage statistics contain nothing that identifies you: the installation identifier described above is random and not tied to your name or your Apple Account. The developer therefore holds nothing about you to access, correct or delete.
+
+You can stop the usage statistics at any time with the switch described above. You also control what is on your device: turn location access off at any time in iOS Settings, delete parcels in the app, or delete the app to remove all of them. Deleting the app resets nothing on Google's side, but it stops any further statistics; the event records already sent are deleted after the 14 months described above.
 
 ## Changes
 

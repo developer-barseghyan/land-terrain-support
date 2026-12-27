@@ -8,7 +8,7 @@ permalink: /terms
 
 **Land Terrain: Topo & Drainage**
 
-Effective date: 24 November 2026<br>
+Effective date: 18 December 2026<br>
 Developer: Tigran Barseghyan<br>
 Contact: **developer.barseghyan@gmail.com**
 

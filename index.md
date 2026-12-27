@@ -36,7 +36,7 @@ From the USGS 3D Elevation Program (3DEP): bare-earth lidar at 1 meter, or 2 met
 
 ### Does it work outside the United States?
 
-The app does; the data does not. You can live anywhere, but the land has to be in the United States, because the elevation comes from the U.S. Geological Survey. If you are abroad, the map opens on US land; search for yours or move the map to it. Drawing, importing or exploring land anywhere else shows "This area is not available yet. Land Terrain works for land in the United States." Nothing is saved or downloaded and your free parcel is not used.
+The app does; the data does not. You can live anywhere, but the land has to be in the United States, because the elevation comes from the U.S. Geological Survey. If you are abroad, the map opens on US land; search for yours or move the map to it. A circle around you cannot be made while you are abroad, but you can search for a place in the United States and make it there. Drawing, importing or exploring land anywhere else shows "This area is not available yet. Land Terrain works for land in the United States." Nothing is saved or downloaded and your free parcel is not used.
 
 ### What about Alaska, Hawaii and the territories?
 
@@ -68,7 +68,7 @@ A single analysis has a size limit so that it fits in the phone's memory. Draw a
 
 ### How do I bring in my boundary?
 
-Draw it on the map, use a circle around where you stand or around a place you search for, or import a KML, KMZ, GPX or GeoJSON file (from the Files app, Mail or AirDrop, or with **Open in Land Terrain**). Parcels you plot in **Deed to Map** appear under **Add your land › From Deed to Map**.
+Draw it on the map, use a circle around where you stand or around a place you search for, or import a KML, KMZ, GPX or GeoJSON file (from the Files app, Mail or AirDrop, or with **Open in Land Terrain**). If you plotted your parcel in **Deed to Map**, export it there as KML or GPX and bring the file in with **Add your land › Import a file**. No boundary yet? **Add your land › Find my boundary by address or deed** opens Deed to Map, which finds it by the address or draws it from your deed.
 
 ### How much space does it use, and how do I free it?
 
@@ -94,7 +94,7 @@ Purchases are handled by Apple. Request a refund at [reportaproblem.apple.com](h
 
 ## Privacy
 
-No account and no advertising. The app sends usage statistics (which tools are used) through Google Analytics, not linked to you and never with the location of your land. Read the [Privacy Policy]({{ site.baseurl }}/privacy).
+No account and no advertising. The app sends usage statistics (which tools are used) through Google Analytics, not linked to you and never with the location of your land; you can turn them off in **Settings > Privacy**. Read the [Privacy Policy]({{ site.baseurl }}/privacy).
 
 ---
 
