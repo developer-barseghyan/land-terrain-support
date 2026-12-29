@@ -8,13 +8,9 @@ permalink: /terms
 
 **Land Terrain: Topo & Drainage**
 
-Effective date: 18 December 2026<br>
-Developer: Tigran Barseghyan<br>
-Contact: **developer.barseghyan@gmail.com**
+In force since 29 December 2026. Land Terrain is made by Tigran Barseghyan, an independent developer in Armenia ("I" and "me" below).
 
-By downloading or using the app you agree to these terms. Your use is also subject to Apple's Licensed Application End User License Agreement, which governs apps from the App Store.
-
----
+This page is the agreement between you and me about Land Terrain; installing or using the app means you accept it. Apple's standard license for App Store apps, the Licensed Application End User License Agreement, applies as well.
 
 ## 1. A planning tool, not a survey
 
@@ -30,58 +26,58 @@ The app does not show property lines. A boundary you draw or import is shown as 
 
 The app uses public data: the USGS 3D Elevation Program (lidar elevation), the USGS National Hydrography Dataset (mapped streams) and NOAA Atlas 14 (rainfall). These datasets have their own accuracy, age and gaps. Lidar shows the ground on the day it was flown; earthwork, culverts, tile drains, buildings and vegetation can make the real ground and the real flow of water differ from what the data shows.
 
-Every result says what it came from: the resolution, the survey year where known, and the date you downloaded it. Watersheds carry a confidence grade; a low grade means the terrain is too flat or too altered to trust the result. Creek crossing figures are planning estimates. The developer does not control these services and does not guarantee that they are available, current or correct.
+Every result says what it came from: the resolution, the survey year where known, and the date you downloaded it. Watersheds carry a confidence grade; a low grade means the terrain is too flat or too altered to trust the result. Creek crossing figures are planning estimates. These services are run by others: I cannot promise that they are online, up to date or right.
 
-## 3. Your content
+## 3. Your parcels are yours
 
-Your parcels and everything you save with them remain yours. They are stored on your device; the developer does not receive them, cannot access them and claims no rights over them. See the [Privacy Policy]({{ site.baseurl }}/privacy).
+Whatever you draw, import, measure or save in Land Terrain belongs to you. It is kept on your device. None of it is sent to me, I have no way to look at it, and I claim no rights to it. The [Privacy Policy]({{ site.baseurl }}/privacy) has the details.
 
-You are responsible for having the right to use any boundary file you import.
+If you bring in a boundary file made by someone else, make sure you are allowed to use it.
 
 ## 4. Purchases
 
 The app is free to download. The free version includes one saved parcel with the Terrain, Water and Slope layers and the map image, and Explore with flow paths, wet spots, slope and terrain. Measuring the watershed above a point in Explore is part of Land Terrain Pro.
 
-**Land Terrain Pro is a one-time purchase, not a subscription.** There is nothing to renew and nothing to cancel. It is available to your Family Sharing group. The price is shown in the app and on the App Store before you buy. Pro works for land in the United States, like the rest of the app.
+**You pay for Land Terrain Pro once; it is not a subscription.** Nothing renews, so there is nothing to cancel. You see the price in the app and on the App Store before you buy, and members of your Family Sharing group can use the purchase too. Like the rest of the app, Pro is for land in the United States.
 
-Purchases are processed by Apple through your Apple Account and are subject to Apple's terms. Refunds are handled by Apple, not by the developer; request one through Apple's refund process. Prices may change for future purchasers; a purchase already made is not affected. Use **Restore purchases** to unlock Pro on another device signed in to the same Apple Account.
+Apple takes the payment, through your Apple Account and under its own terms, and Apple decides on refunds: ask for one at [reportaproblem.apple.com](https://reportaproblem.apple.com). If the price changes later, that concerns new buyers only, not a purchase you have made. On another device with the same Apple Account, **Restore purchases** brings Pro back.
 
-A refund or a revoked purchase returns the app to its free features. **It never deletes parcels you have created.**
+When a purchase is refunded or withdrawn, the Pro tools lock again. **The parcels you have made are not deleted.**
 
-## 5. Acceptable use
+## 5. Using it honestly
 
-Do not use the app's results to misrepresent land, drainage or a design to another person, or present them as a survey, an engineered design or a professional's work. Do not use the app in any way that breaks the law where you are.
+Show the results for what they are: estimates. Do not pass them off as a survey, an engineered design or the work of a professional, and do not use them to mislead anyone about a piece of land, its drainage or a plan for it. Keep to the law of the place you are in.
 
-Do not attempt to reverse engineer, decompile or redistribute the app, except where that restriction is unenforceable under applicable law.
+The app itself may not be taken apart to get at its code, or passed on to others, unless the law gives you that right whatever these terms say.
 
 ## 6. No warranty
 
-The app and its results are provided "as is" and "as available", without warranty of any kind, express or implied, including any warranty of merchantability, fitness for a particular purpose, accuracy or non-infringement.
+You get the app and its results as they are and as they happen to be available. **I give no warranty for them of any kind, stated or implied.** That includes the warranties the law may otherwise read into a sale: that a product is of merchantable quality (merchantability), that it is fit for a particular purpose, that it is accurate, and that it infringes nobody's rights.
 
-The developer does not warrant that the app will be uninterrupted or error free, or that any result it produces is accurate or suitable for any purpose.
+In particular, I do not promise that the app will always run or run without faults, or that a contour, a watershed, a pond volume, a grade, a peak flow, a pipe size or any other result is correct or good enough for what you have in mind.
 
-## 7. Limitation of liability
+## 7. Limits of my liability
 
-To the fullest extent permitted by law, the developer is not liable for any indirect, incidental, special, consequential or punitive damages, or for any loss of property, crops, livestock, profits, data or goodwill, or any damage from water, earthwork or construction, arising from your use of the app or from reliance on anything it produces.
+Water, earth and construction can do expensive damage, so please read this part. As far as the law allows, I am not liable for
 
-Where liability cannot be excluded, it is limited to the amount you paid for the app in the twelve months before the claim.
+- any damage done by water, earthwork or building;
+- the loss of property, crops, livestock, profits, data or goodwill;
+- any indirect, incidental, special or consequential loss, or punitive damages;
 
-Nothing in these terms limits liability for fraud, or for anything else that cannot lawfully be limited.
+when it comes from using the app or from relying on anything the app shows, exports or prints.
 
-## 8. Changes
+If the law does not let me exclude liability altogether, the most I owe is what you paid for the app in the twelve months before your claim.
 
-These terms may be updated. The effective date above changes with them and the current version appears at this address. Continuing to use the app after a change means you accept it.
+None of this limits liability for fraud, or any other liability that the law says cannot be limited.
 
-## 9. Where you stand
+## 8. When these terms change
 
-The app is published by an independent developer based in Armenia and is distributed through Apple's App Store. Your purchase is made from Apple and is also subject to Apple's own terms.
+The current text is always on this page, with the date it came into force at the top. If you go on using Land Terrain after a change, the new text applies to you.
 
-Nothing here removes any right you have under the mandatory consumer law of the country you live in. Where these terms and that law disagree, that law wins.
+## 9. Your rights as a consumer
 
-## 10. Contact
+You buy the app from Apple's App Store, so Apple's terms cover the sale as well. The consumer protection law of the country you live in may give you rights that no agreement can take away. You keep all of them, and where they and this page disagree, they come first.
 
-**developer.barseghyan@gmail.com**
+## 10. Questions
 
----
-
-[Support]({{ site.baseurl }}/) · [Privacy Policy]({{ site.baseurl }}/privacy)
+Write to **developer.barseghyan@gmail.com**.

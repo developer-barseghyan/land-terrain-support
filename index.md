@@ -64,7 +64,7 @@ No. Tiles that already arrived are kept. Open the parcel again with a connection
 
 ### "Too large for one parcel"
 
-A single analysis has a size limit so that it fits in the phone's memory. Draw a tighter boundary, or split the land into two or more parcels. The message says the largest size that fits. While drawing or importing, Save stays off until the land fits, and your free parcel is not used.
+A single analysis has a size limit so that it fits in the phone's memory. The limit is on the rectangle around your land, so a long, narrow or spread-out shape can reach it with fewer acres; the app then says "Too long or spread out for one parcel". Draw a tighter boundary, or split the land into two or more parcels. When the land itself is too large, the message says the largest size that fits. While drawing or importing, Save stays off until the land fits, and your free parcel is not used.
 
 ### How do I bring in my boundary?
 

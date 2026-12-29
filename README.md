@@ -1,8 +1,8 @@
 # Land Terrain support site
 
-Support, privacy policy and terms of use for **Land Terrain: Topo & Drainage**, in the same Jekyll layout as the
-other apps' support sites (Deed to Map's `deed-to-map-support`), with Land Terrain's own colors
-(`docs/design-tokens.md`), light and dark. This folder is the source; it is published as its own GitHub
+Support, privacy policy and terms of use for **Land Terrain: Topo & Drainage**, in a Jekyll layout of its own
+(AD-106): a band of deep water blue with the contours of the app's sample land (`assets/contours.svg`, every 20 ft, from
+the Ozarks lidar fixture), then the text, light and dark (`docs/design-tokens.md`). This folder is the source; it is published as its own GitHub
 repository, `land-terrain-support`. (This README is excluded from the published site in `_config.yml`.)
 
 | Page | File | URL | App Store Connect field |
@@ -19,9 +19,9 @@ The Universal Links files are **not** here: they belong to the root site and are
 
 ## Before publishing
 
-- The effective date is 27 December 2026 on `privacy.md` and 18 December 2026 on `terms.md`: the date each text last changed. A change to either text changes its date.
+- The effective date is 27 December 2026 on `privacy.md` and 29 December 2026 on `terms.md` (set it to the day you publish): the date each text last changed. A change to either text changes its date.
 - The contact address is developer.barseghyan@gmail.com on every page.
-- Section 9 of the terms assumes you publish from Armenia, as in Deed to Map's terms.
+- The first paragraph of the terms says that you are based in Armenia.
 
 ## 1. Create the repository and publish
 
